@@ -1,5 +1,5 @@
-const CACHE='tempo-mobile-shell-v9';
-const SHELL=['/','/index.html','/mobile-v9.css','/core-v4.js','/mobile-v9.js','/manifest.webmanifest','/timefelt-icon-180.png','/timefelt-icon-192.png','/timefelt-icon-512.png','/timefelt-icon.svg'];
+const CACHE='tempo-mobile-shell-v10';
+const SHELL=['/','/index.html','/mobile-v10.css','/core-v4.js','/backup-v1.js','/mobile-v10.js','/manifest.webmanifest','/timefelt-icon-180.png','/timefelt-icon-192.png','/timefelt-icon-512.png','/timefelt-icon.svg'];
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE);for(const path of SHELL){const response=await fetch(path,{cache:'reload'});if(!response.ok||response.redirected)throw new Error('App shell is not available');await cache.put(path,response)}await self.skipWaiting()})())});
 self.addEventListener('activate',event=>{event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('tempo-mobile-shell-')&&key!==CACHE)await caches.delete(key);await self.clients.claim()})())});
 self.addEventListener('fetch',event=>{const url=new URL(event.request.url);if(event.request.method!=='GET'||url.origin!==self.location.origin)return;if(event.request.mode==='navigate'&&(url.pathname==='/'||url.pathname==='/index.html')){event.respondWith((async()=>{try{return await fetch(event.request)}catch{return await caches.match('/')||Response.error()}})());return}if(SHELL.includes(url.pathname)){event.respondWith((async()=>await caches.match(url.pathname)||fetch(event.request))())}});
