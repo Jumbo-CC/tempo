@@ -6,7 +6,7 @@ A mobile-first time tracker designed for the iPhone Home Screen. Built with HTML
 
 - Start, pause, resume, and stop activity tracking.
 - Automatically save stopped sessions as **Unknown activity**.
-- Name, categorize, or delete activities later; confirm deletion and undo it if needed.
+- Name or categorize activities later. Swipe left on a saved activity to reveal Delete; confirm deletion and undo it if needed. Keyboard users can press Left Arrow to reveal Delete or open the activity to edit or delete it.
 - View daily and weekly summaries, with paused time excluded and sessions split correctly across midnight.
 - Choose Work, Personal, Learning, Exercise, Break, or Food. Existing uncategorized records remain included in totals.
 - Export activities as CSV.
@@ -49,8 +49,8 @@ Activities and timer state are stored locally on the device in `localStorage`. T
 ## Source layout
 
 - `index.html`: screen markup and dialogs.
-- `mobile-v6.js`: UI behavior, local persistence, and reports.
-- `mobile-v7.css`: responsive dark theme.
+- `mobile-v8.js`: UI behavior, local persistence, and reports.
+- `mobile-v8.css`: responsive dark theme.
 - `core-v4.js`: timer state transitions, migrations, and time allocation.
 - `sw.js` and `manifest.webmanifest`: installation and offline app shell.
 - `core.test.cjs`: timer, migration, deletion, and calendar checks.
