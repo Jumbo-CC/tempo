@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Timefelt — warm cream smiling clock app icon</title>
+  <defs>
+    <linearGradient id="cream" x1="0" y1="0" x2="0.85" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#FFF1DE"/>
+      <stop offset="1" stop-color="#F2DFC3"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="0.2" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#E77B23"/>
+      <stop offset="1" stop-color="#CF5F13"/>
+    </linearGradient>
+    <filter id="handShadow" x="-30%" y="-55%" width="160%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <!-- Full-bleed background: the operating system supplies the app-icon mask. -->
+  <rect id="background" width="1024" height="1024" fill="url(#cream)"/>
+  <g id="eyes" fill="url(#orange)">
+    <circle cx="333" cy="328" r="32"/>
+    <circle cx="683" cy="328" r="32"/>
+  </g>
+  <g id="clock-hands">
+    <g transform="translate(0 15)" opacity=".24" filter="url(#handShadow)" fill="#9B541C" stroke="#9B541C" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 247,584 L 507,708 L 807,501" fill="none" stroke-width="57"/>
+      <circle cx="507" cy="708" r="36" stroke="none"/>
+    </g>
+    <path id="hands" d="M 247,584 L 507,708 L 807,501" fill="none" stroke="url(#orange)" stroke-width="57" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 247,574 L 507,698 L 807,491" fill="none" stroke="#FFA453" stroke-width="8" opacity=".34" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="pivot" cx="507" cy="708" r="36" fill="url(#orange)"/>
+  </g>
+</svg>

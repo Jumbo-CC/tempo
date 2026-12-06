@@ -1,4 +1,4 @@
-# Tempo
+# timefelt
 
 A mobile-first time tracker designed for the iPhone Home Screen. Built with HTML, CSS, and vanilla JavaScript, with a dark theme throughout.
 
@@ -49,8 +49,8 @@ Activities and timer state are stored locally on the device in `localStorage`. T
 ## Source layout
 
 - `index.html`: screen markup and dialogs.
-- `mobile-v8.js`: UI behavior, local persistence, and reports.
-- `mobile-v8.css`: responsive dark theme.
+- `mobile-v9.js`: UI behavior, local persistence, and reports.
+- `mobile-v9.css`: responsive dark theme.
 - `core-v4.js`: timer state transitions, migrations, and time allocation.
 - `sw.js` and `manifest.webmanifest`: installation and offline app shell.
 - `core.test.cjs`: timer, migration, deletion, and calendar checks.
@@ -58,3 +58,7 @@ Activities and timer state are stored locally on the device in `localStorage`. T
 ## Product changes
 
 Ask the owner before deciding ambiguous product behavior or workflow changes. Clearly specified requests can be implemented directly.
+
+## Branding updates
+
+The app is now named timefelt. Its storage key, manifest identity, scope, and website address remain unchanged so existing activities remain available. The provided SVG icon is included along with 180, 192, and 512 pixel PNG versions.
