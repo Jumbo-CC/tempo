@@ -50,7 +50,7 @@ Activities and timer state are stored locally on the device in `localStorage`. T
 
 - `index.html`: screen markup and dialogs.
 - `mobile-v6.js`: UI behavior, local persistence, and reports.
-- `mobile-v6.css`: responsive dark theme.
+- `mobile-v7.css`: responsive dark theme.
 - `core-v4.js`: timer state transitions, migrations, and time allocation.
 - `sw.js` and `manifest.webmanifest`: installation and offline app shell.
 - `core.test.cjs`: timer, migration, deletion, and calendar checks.
